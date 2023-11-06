@@ -51,8 +51,10 @@ Gtkwave installation
 
 ![gtkwave](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/eb9ab7f3-be17-4502-8072-97df47b21e2c)
 
-Day 
-_**RTL design using verilog with SKY130 technology**_
+**Day 2**
+**RTL design using verilog with SKY130 technology**
+
+***
 
  1 : Environment setup for running the other labs
  
@@ -79,6 +81,7 @@ and paste to gitclone and then if you hit the enter this will create this direct
 
 
 Making directory 
+
 ![SKY130RTLDesignAndSynthesisWorkshops](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/33d184b1-6cae-4064-9270-e37945376abb)
 
 Lab 2 : How to work with iverilog and GTKwave
@@ -558,6 +561,8 @@ Gtkwave:
   we get
 
   ![Screenshot 2023-11-03 195924](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/0f1dbf14-c529-4e7a-9d47-b5baecb33f40)
+
+
 
  
      

@@ -12,7 +12,7 @@ First step: Installed VMBox and Ubuntu 20.04.
 
 Hardware Requirements set as 6 GB RAM, 70 GB HDD for the virtual machine.
 
-Yosys Installation Flow
+**Yosys Installation Flow**
 
 
 `    $ git clone https://github.com/YosysHQ/yosys.git`
@@ -44,7 +44,7 @@ iverilog Installation Flow
 
 ![iverilog](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/e3a727b0-34fb-4f58-9c30-030bb62f55d0)
 
-Gtkwave installation
+**Gtkwave installation**
 
         sudo apt update
         sudo apt install gtkwave
@@ -199,22 +199,22 @@ yosys> !vim good_mux_netlist .v
 **Flop synthesis simulation :**
 
 1. * we are using this three files:
-1. * 1)dff_asyncres.v 
-1. * 2)dff_async_set.v
-1. * 3)dff_asyncres_syncres.v
+1. * dff_asyncres.v 
+1. * dff_async_set.v
+1. * dff_asyncres_syncres.v
 
 
-let's check dff_async_set.v
+**let's check dff_async_set.v**
 
 step 1:  
 
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files/iverilog dff_asyncres.v tb_dff_asyncres.v
+               `  rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files/iverilog dff_asyncres.v tb_dff_asyncres.v`
                  
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files#./a.out
+                 `rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files#./a.out`
                  
-                 //we get vcd file ,copy tat file and paste 
+                 `//we get vcd file ,copy tat file and paste `
                  
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# gtkwave ./tb_dff_asyncres.vcd
+                 `rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# gtkwave ./tb_dff_asyncres.vcd`
                  
 we get
 
@@ -224,7 +224,7 @@ when reset came it was not waiting for clock edge and immediately output went lo
 ![Async reset](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/70dbac0a-e13e-49df-afeb-f997335a3284)
 
 
-2) Let's check dff_async_set.v
+**2) Let's check dff_async_set.v**
  
 
                  rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files/iverilog dff_async_set.v tb_dff_async_set.v
@@ -244,16 +244,16 @@ when reset came it was not waiting for clock edge and immediately output went lo
   
 ![async set](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/383f7c09-7b9a-4c29-a5db-9ee56671c211)
 
-3) let's check dff_syncres.v
+**3) let's check dff_syncres.v**
 
 
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files/iverilog dff_syncres.v tb_dff_syncres.v
+                  rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files/iverilog dff_syncres.v tb_dff_syncres.v
+                  
+                  rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files#./a.out
                  
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files#./a.out
-                 
-                 //we get vcd file ,copy tat file and paste 
-                 
-                 rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# gtkwave  tb_dff_syncres.vcd
+                  //we get vcd file ,copy tat file and paste 
+                  
+                  rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# gtkwave  tb_dff_syncres.vcd
 
    we get
 
@@ -308,11 +308,11 @@ now synthesiz dff_syncres.v
 ![async set async  reset](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/989938f4-f589-4a86-80af-b3b2469ba155)
 
 
-DAY 3
+**DAY 3**
 
-Logic Optimization: combinational and sequential
+**Logic Optimization: combinational and sequential**
 
-Combinational Logic Optimisation
+**Combinational Logic Optimisation**
 
          rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# yosys
          yosys>read_liberty -lib ../lib/sky130_fd_sc_hd_tt_025C_1v80.lib
@@ -349,9 +349,9 @@ we get
 ![3 1](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/01f686f1-2f1a-4b39-895b-bb08239c67cd)
 
 
-Sequential Logic Optimisation
+**Sequential Logic Optimisation**
 
- dff_const1: 
+ **dff_const1: **
 
     
          rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# yosys
@@ -376,7 +376,7 @@ we get
 
 
 Another example 
-Dff_const2:
+**Dff_const2:**
 
 
          rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# yosys
@@ -398,7 +398,7 @@ we get
 ![1 (2)](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/d89920b3-10e7-47c3-92f4-2eba71badc5b)
 
 
-Unused output optimization : 
+**Unused output optimization :** 
 
          rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog files# yosys
          yosys>read_liberty -lib ../lib/sky130_fd_sc_hd_tt_025C_1v80.lib
@@ -427,14 +427,14 @@ If we modify the RTL we see following changes
 three flops are added (infered).
 
 
-After Change in RTl we get
+After Change in RTL we get
 
 ![2 (2)](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/76fafcdb-f956-4931-8b77-c671ee9b2c87)
 
 
-DAY 4:
+**DAY 4:**
 
-GLS, blocking vs non-blocking and Synthesis-Simulation mismatch
+**GLS, blocking vs non-blocking and Synthesis-Simulation mismatch**
 
 GLS : Gate level simulation
 
@@ -447,9 +447,10 @@ GLS using IVERILOG
 How to invoke GLS 
 
 Requirement:
-              1)Netlist
-              2) verilog models of standard cell libraries
-              3) Testbench 
+            
+               1. Netlist
+               2.verilog models of standard cell libraries
+               3.Testbench 
 
 
 Process :
@@ -483,7 +484,7 @@ Now synthesise this
 ![Screenshot (1)](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/5721da9a-5639-4b91-ad17-3ca45d29ecfd)
 
 
-Bad_Mux:
+**Bad_Mux:**
 
     rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog file# iverilog bad_mux.v tb_bad_mux.v
     rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog file# ./a.out
@@ -520,7 +521,7 @@ We get
 ![Screenshot 2023-11-03 190204](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/46265b2b-2756-43ef-a452-d7e74c3340bb)
 
 
-Synthesis simulation mismatch using blocking caveat:
+**Synthesis simulation mismatch using blocking caveat:**
 
            
              rohit@rohit-VirtualBox:~/sky130RTLDesignAndSynthesisWorkshop/verilog file# iverilog blocking_cavet.v tb_blocking_cavet.v

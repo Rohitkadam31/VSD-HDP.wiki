@@ -5,34 +5,34 @@ This repository contains the entire flow from the RTL design to GDSII. It covers
 
 **Day 0**: Created the Github repository
 
-Day 1: Installation of the tools required. 
+**Day 1**: Installation of the tools required. 
 
-First step: Installed VMBox and Ubuntu 20.04.
+**First step**: Installed VMBox and Ubuntu 20.04.
 
 Hardware Requirements set as 6 GB RAM, 70 GB HDD for the virtual machine.
 
 Yosys Installation Flow
 
 
-    $ git clone https://github.com/YosysHQ/yosys.git
+   `` $ git clone https://github.com/YosysHQ/yosys.git``
 
-    $ cd yosys
+    ``$ cd yosys``
 
-    $ sudo apt install make (If make is not installed please install it) 
+    ``$ sudo apt install make (If make is not installed please install it) ``
 
-    $ sudo apt-get install build-essential clang bison flex \
+    ``$ sudo apt-get install build-essential clang bison flex \``
 
-    libreadline-dev gawk tcl-dev libffi-dev git \
+    ``libreadline-dev gawk tcl-dev libffi-dev git \``
     
-    graphviz xdot pkg-config python3 libboost-system-dev \
+    ``graphviz xdot pkg-config python3 libboost-system-dev \``
     
-    libboost-python-dev libboost-filesystem-dev zlib1g-dev
+    ``libboost-python-dev libboost-filesystem-dev zlib1g-dev``
     
-    $ make config-gcc
+    ``$ make config-gcc``
 
-    $ make 
+    ``$ make ``
 
-    $ sudo make install
+    ``$ sudo make install``
 
 invoke using yosys
 ![yosys](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/7c9a13e7-e7d7-4925-abdf-f5fb9b6cc3aa)

@@ -127,7 +127,7 @@ We get design and testbench
      
 ![verilog files](https://github.com/Rohitkadam31/VSD-HDP/assets/148602919/c33c10b1-3b0b-4ac3-b366-854124480392)
 
-Lab 3: Introduction to synthesizer (yosys)
+**Lab 3: Introduction to synthesizer (yosys)**
 
 Step 1: Invoke yosys 
   
@@ -196,12 +196,12 @@ we get
 yosys> !vim good_mux_netlist .v
 
 
-Flop synthesis simulation :
+**Flop synthesis simulation :**
 
-we are using this three files:
-1)dff_asyncres.v 
-2)dff_async_set.v
-3)dff_asyncres_syncres.v
+1. * we are using this three files:
+1. * 1)dff_asyncres.v 
+1. * 2)dff_async_set.v
+1. * 3)dff_asyncres_syncres.v
 
 
 let's check dff_async_set.v

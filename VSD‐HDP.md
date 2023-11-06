@@ -1,4 +1,4 @@
-** # VSD-HDP **
+**# VSD-HDP**
 
 **VLSI Hardware Development program.**
 
